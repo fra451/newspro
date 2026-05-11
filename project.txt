@@ -1,0 +1,156 @@
+Important Features for News Pro
+1. User Interface
+
+
+Header with logo and navigation
+
+
+Footer (copyright, links, social media)
+
+
+Responsive design (mobile + desktop)
+
+
+Dark mode/light mode
+
+
+2. News Features
+
+
+Latest news section
+
+
+Breaking news banner
+
+
+Categories:
+
+
+Politics
+
+
+Sports
+
+
+Entertainment
+
+
+Technology
+
+
+Business
+
+
+Health
+
+
+
+
+3. Search & Filter
+
+
+Search bar
+
+
+Filter by category
+
+
+Filter by date
+
+
+4. News Details Page
+When user clicks a news card:
+
+
+Full article
+
+
+Author
+
+
+Date published
+
+
+Related articles
+
+
+Share buttons
+
+
+5. Authentication
+
+
+Login/Register
+
+
+Logout
+
+
+User profile
+
+
+6. Admin Dashboard
+For managing news:
+
+
+Add news article
+
+
+Edit article
+
+
+Delete article
+
+
+Upload image
+
+
+7. Extra Features
+
+
+Comments section
+
+
+Save/bookmark articles
+
+
+Newsletter subscription
+
+
+Ads section
+
+
+Example Pages Flow
+
+
+Home
+
+
+Category page
+
+
+Single article page
+
+
+Login/Register
+
+
+Admin dashboard
+
+
+Contact/About
+
+
+Tech stack idea:
+
+
+Frontend: React + Vite
+
+
+Styling: CSS / Tailwind
+
+
+Backend: Node.js + Express
+
+
+Database: mysql
